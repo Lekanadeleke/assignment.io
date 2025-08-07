@@ -1,0 +1,440 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+
+}
+.main {
+    width: 90%;
+    margin: 2rem auto;
+    box-shadow: 2px 15px 20px rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+}
+.header {
+    display: flex;
+    background-color: #3E76ED;
+    padding: 2rem 3rem;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+}
+.header .student {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    width: 50%;
+}
+.header .student #profile {
+    background-color: #fff;
+    padding: .8rem;
+    color: #3E76ED;
+    border-radius: 100%;
+    text-align: center;
+    font-size: 15px;
+    justify-content: center;
+    margin-right: 1rem;
+}
+.header .student h1{
+    color: #fff; 
+    font-size: 21px; 
+    font-weight: 400;
+}
+
+.header .name {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    width: 50%;
+}
+.header .name h1{
+    color: #fff; 
+    margin-right: 1rem;
+    font-size: 18px; 
+    font-weight: 200;
+}   
+
+.header .name #profile {
+    background-color: #fff;
+    padding: .8rem;
+    color: #3E76ED;
+    border-radius: 100%;
+    text-align: center;
+    font-size: 15px;
+    justify-content: center;
+    margin-right: 1rem;
+}
+.body {
+    display: flex;
+}
+.body .dashboard {
+    width: 20%;
+    border-right: 2px solid #E1E2E4;
+    padding: 1rem 2rem;
+}
+.body .dashboard ul {
+    width: 100%;
+}
+.body .dashboard ul li {
+    line-height: 3rem;
+    display: block;
+}
+.body .dashboard ul li a{
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+}
+.body .dashboard ul li:hover, .body .dashboard ul li a:hover{
+    background-color: #697ED7;
+    padding: .5rem 1rem;
+    color: white;
+    border-radius: 10px;
+    transition: 1s ease;
+    cursor: pointer;
+}
+.dashboard-content {
+    padding: 1.5rem 0;
+    width: 70%;
+    margin: 0 auto;
+}
+.dashboard-content h1 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 0;
+}
+.dashboard-content .introduction {
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    margin-top: 1rem;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.dashboard-content .introduction h1 {
+    font-size: 18px;
+    font-weight: bold; 
+    margin-bottom: .5rem;
+}
+.dashboard-content .introduction .date h5 {
+    font-size: 16px;
+    font-weight: 200;
+}
+.dashboard-content .introduction .date p {
+    margin-top: .5rem;
+    
+}
+.dashboard-content .introduction a {
+    position: absolute;
+    top: 50%;
+    right: 7%;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    padding: .5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #697ED7;
+    text-align: left;
+    margin-left: 35rem;
+}
+
+.dashboard-content .lecture  {
+    margin-top: 1rem;
+    margin-bottom: none;
+}
+.dashboard-content .lecture .lecture-1 {
+    display: flex;
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.dashboard-content .lecture .lecture-1 .intro-head h1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.dashboard-content .lecture .lecture-1 .intro-head p {
+    font-size: 16px;
+    margin-top: .5rem;
+    
+}
+.dashboard-content .lecture .lecture-1 .date {
+    display: flex;
+    margin-top: 1rem;
+}
+.dashboard-content .lecture .lecture-1 .date a {
+    margin-left: 3.5rem;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    padding: .5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #697ED7;
+    text-align: left;
+    
+}
+.dashboard-content .lecture .lecture-1 .date p {
+    margin-left: 20rem;
+    padding-top: .5rem;
+}
+.lecture-2 {
+    display: flex;
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    margin-bottom: 1.5rem;
+}
+.lecture-2 .intro-head-2 h1 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: .5rem;
+}
+.lecture-2 .date {
+    display: flex;
+}
+.dashboard-content .lecture-2 .date a {
+    margin-left: 3.5rem;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    padding: .5rem 1rem;
+    padding-top: 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #697ED7;
+    text-align: left;
+}
+.dashboard-content .lecture-2 .date p {
+    margin-left: 20rem;
+    padding-top: .5rem;
+}
+.lecture-3 {
+    display: flex;
+    background-color: #fff;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    margin-top: 1rem;
+    /* position: relative; */
+    margin-bottom: 1.5rem;
+}
+.lecture-3 h1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.lecture-3 p {
+    margin-left: 10rem;
+    margin-right: 10rem;
+}
+.lecture-3 a {
+    margin-left: 3.5rem;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    padding: .5rem 1rem;
+    color: #3E76ED;
+}
+/* Recorded video */
+
+
+/* Media Queries */
+@media (max-width: 768px) {
+body{
+     
+}
+.main {
+    width: 90%;
+    margin:1rem auto;
+    box-shadow: 2px 15px 20px rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+    margin-bottom: 4rem;
+    padding-bottom: 20rem;
+}
+.header {
+    display: flex;
+    background-color: #3E76ED;
+    padding: 1rem 1.5rem;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+}
+.header .student #profile {
+    background-color: #fff;
+    padding: rem;
+    color: #3E76ED;
+    border-radius: 100%;
+    text-align: center;
+    font-size: 15px;
+    justify-content: center;
+    margin-right: rem;
+}
+.header .student h1{
+    color: #fff; 
+    font-size: 14px; 
+    font-weight: bold;
+}
+.header .name h1{
+    color: #fff; 
+    margin-right: 1rem;
+    font-size: 14px; 
+    font-weight: bold;
+} 
+/* body */
+.body {
+    display: block;
+}
+.body .dashboard {
+    width: 20%;
+    border-right: 2px solid #E1E2E4;
+    padding: 1rem 2rem;
+}
+.body .dashboard ul {
+    margin: 0 auto;
+    width: 60%;
+    justify-content: center;
+    text-align: center;
+}
+.body .dashboard ul li {
+    line-height: 3rem;
+    display: block;
+}
+.body .dashboard ul li a{
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+}
+.body .dashboard {
+    width: 80%;
+    border-right: 0;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    text-align: center;
+    border-bottom: 2px solid #697ED7;
+}
+.dashboard-content {
+    padding: 1.5rem 0;
+    width: 90%;
+    margin: 0 auto;
+}
+.dashboard-content .introduction {
+    width: 100%;
+    padding: 1rem;
+}
+.dashboard-content .introduction h1 {
+    font-size: 18px;
+    font-weight: bold; 
+    margin-bottom: .5rem;
+}
+.dashboard-content .introduction .date h5 {
+    font-size: 16px;
+    font-weight: 200;
+}
+.dashboard-content .introduction .date p {
+    margin-top: .5rem;
+    
+}
+.dashboard-content .introduction a {
+    width: 40%;
+    position: absolute;
+    top: 50%;
+    right: 15%;
+    box-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    padding: .5rem 1rem;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: #697ED7;
+    text-align: left;
+    margin-left: 35rem;
+}
+.body .dashboard ul li:hover, .body .dashboard ul li a:hover{
+    background-color: #697ED7;
+    padding: .5rem 1rem;
+    color: white;
+    border-radius: 10px;
+    transition: 1s ease;
+    cursor: pointer;
+}
+.dashboard-content .lecture .lecture-1 {
+    display: block;
+    padding-left: 1rem;
+}
+.dashboard-content .lecture .lecture-1 .intro-head h1 {
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+}
+.dashboard-content .lecture .lecture-1 .intro-head p {
+    width: 100%;
+    font-size: 15px;
+}
+.dashboard-content .lecture .lecture-1 .date p{
+    margin-left: 0;
+    margin-right: 1rem;
+    
+}
+.dashboard-content .lecture .lecture-1 .date a{
+    margin-left: 0;
+}
+.lecture-2 {
+    display: block;
+    padding-left: 1rem;
+}
+.lecture-2 .intro-head-2 {
+    display: block;
+}
+.lecture-2 .intro-head-2 p {
+    width: 100%;
+    font-size: 15px;
+}
+.lecture-2 .date {
+    margin-top: 1rem;
+}
+.dashboard-content .lecture-2 .date p {
+    margin-left: 0;
+    margin-right: 1rem;
+    padding-top: 0;
+    margin-top: .5rem;
+}
+.dashboard-content .lecture-2 .date a {
+    margin-left: 0;
+    padding-top: 0;
+    padding: .5rem 1rem;
+}
+.lecture-3 {
+    display: block;
+    position: relative;
+}
+.lecture-3 h1{
+    width: 100%;
+    margin-bottom: 1rem;
+}
+.lecture-3 p{
+    width: 100%;
+    margin: 0;
+    margin-bottom: 1rem;
+}
+.lecture-3 a{
+    right: 35%;
+    position: absolute;
+    top: 45%;
+}
+
+
+
+
+
+/* body end   */
+
+ 
+/* Media Queries end*/
+}
+    
